@@ -1,0 +1,11 @@
+***For Sprint #2, it went according to plan for me. I was able to create a useable login page for our Capstone project. An issue that I ran into was with Git on my laptop. I had to have Rifat upload my LoginReg.html file to Github for me.***
+
+Start:
+-Creating remaining user interface
+-Fix Git
+
+Stop:
+-Figure out why Git commands are not working on my current laptop.
+
+Keep:
+-Continue to work on the user interface so that we can connect everything together after (database, javascript, etc...)
