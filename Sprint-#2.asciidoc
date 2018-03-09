@@ -1,3 +1,0 @@
-As a group, create a functional login page.
-
-We want to create a functional login page for our website to serve the purpose of logging in for a user. We know the login page works when a user attempts to login with their credentials and is sent to the correct page.
