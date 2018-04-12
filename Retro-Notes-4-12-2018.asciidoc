@@ -1,1 +1,14 @@
 ## Retro Notes 4/12/2018
+
+## What we should start doing
+
+*Learn how to use Flask
+*Learn how to use SQLite
+*Make login, signup, and logout pages functional
+
+## What we should stop doing
+
+*Changing the tools that will be used to create the webapp
+
+## What we should keep doing
+
